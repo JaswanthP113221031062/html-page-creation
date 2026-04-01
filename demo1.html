@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student App</title>
+</head>
+<body>
+
+<h1>Student List</h1>
+
+<ul id="students"></ul>
+
+<script>
+let students = ["Arun", "Vijay", "Kumar"];
+
+let list = document.getElementById("students");
+
+students.forEach(s => {
+    let li = document.createElement("li");
+    li.innerText = s;
+    list.appendChild(li);
+});
+</script>
+
+</body>
+</html>
