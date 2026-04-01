@@ -8,6 +8,7 @@
 <h1>Student List</h1>
 
 <ul id="students"></ul>
+<button onclick="addStudent()">Add Student</button>
 
 <script>
 let students = ["Arun", "Vijay", "Kumar"];
@@ -19,6 +20,13 @@ students.forEach(s => {
     li.innerText = s;
     list.appendChild(li);
 });
+
+function addStudent() {
+    let name = prompt("Enter student name");
+    let li = document.createElement("li");
+    li.innerText = name;
+    list.appendChild(li);
+}
 </script>
 
 </body>
